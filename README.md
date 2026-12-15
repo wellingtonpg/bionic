@@ -1,4 +1,6 @@
-<h1 align="center" style="border-bottom: none">Bionic</h1>
+<h1 align="center" style="border-bottom: none">
+    <img alt="Bionic" src="docs/images/bionic-logo.png" width="400"><br>Bionic
+</h1>
 
 <p align="center"><b>Safe, automatic incident remediation for production systems.</b></p>
 
