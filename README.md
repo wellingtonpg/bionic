@@ -7,7 +7,7 @@
 Bionic is an open-source incident remediation platform. It receives alerts from your monitoring tools, runs workflows that fix the problem on the affected systems, and verifies after every step that the fix worked. When a fix does not work, or a step is too risky to run unattended, Bionic stops and pages an engineer with a full report of what it found and what it did.
 
 > [!WARNING]
-> Bionic is in early development. The workflow engine has been selected and the first adapter for collecting failure signals has been built. It is not ready for production use.
+> Bionic is in early development. The workflow engine has been selected and the first adapter for collecting failure signals has been built. Development currently takes place in private repositories, and the code will be published here with the first release. The release date will be announced later. Bionic is not ready for production use.
 
 The features that distinguish Bionic from plain automation are:
 
@@ -89,7 +89,7 @@ flowchart LR
 
 ## Install
 
-There are no releases yet. Install instructions, container images and build-from-source steps will be added with the first release.
+There are no releases yet. Development is under way in private repositories, and the release date will be announced later. Install instructions, container images and build-from-source steps will be added here with the first release.
 
 ## Roadmap
 
