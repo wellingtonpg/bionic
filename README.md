@@ -107,4 +107,4 @@ Bionic is an open-source project and contributions are welcome, including ideas 
 
 ## License
 
-Bionic is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), the license used by most [CNCF](https://cncf.io) projects.
+Bionic is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
